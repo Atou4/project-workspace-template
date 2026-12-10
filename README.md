@@ -1,18 +1,17 @@
-# Reusable project workspace
+# Engineering workspace template
 
-Copy the contents of [workspace](workspace/AGENTS.md) into the new project's shared home. Start with the facts you have, then replace the example and unset fields. Use the same entry point with an agent or a Markdown editor. Use a single shared copy when onboarding a team.
+Use this GitHub template for one codebase or a group of related repos. Copy the contents of [workspace](workspace/AGENTS.md) into the engineering workspace. Use the same entry point from a Markdown editor or an agent.
 
-1. Fill in the project outcome, current state, authoritative issue and decision records, and who can approve work.
-2. Adjust the operations and engineering routes to resources that actually exist. Put host-specific launch notes in the operator's local setup. Include configurable model restrictions only for projects that have accepted them.
-3. Add one active workstream and a few real source links. Start with one small reviewable task.
-4. Run [the evaluation](workspace/evals/README.md) before handing it to someone new.
+1. Add the canonical repo URLs, issue tracker, and owners to the [engineering guide](workspace/ENGINEERING.md).
+2. Record the active issue, evidence, and next action in the [checkpoint](workspace/STATE.md). Link accepted decisions from the [decision log](workspace/DECISIONS.md).
+3. Verify how CI, deployment, and release work in the actual repos. Start with one small issue and run the [evaluation cases](workspace/evals/README.md) before onboarding someone else.
 
-See [what we kept from the three pilots](PATTERNS.md). This template contains no project snapshots, private paths, tool credentials, or runtime configuration.
+See [engineering patterns](PATTERNS.md) for how to recover interrupted work and verify releases.
 
-Run the optional offline check with Python 3.10 or later:
+Run the offline check with Python 3.10 or later:
 
 ```sh
-python3 check_workspace.py /path/to/project-workspace
+python3 check_workspace.py workspace
 ```
 
-It checks local Markdown paths and duplicate resource IDs. Verify external permissions and run the behavioral cases separately.
+Use the target workspace path when validating a copy. The script checks local Markdown links and duplicate resource IDs.

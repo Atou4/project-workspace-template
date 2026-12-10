@@ -1,14 +1,13 @@
-# Project entry point
+# Engineering entry point
 
-Start with [STATE.md](STATE.md). Read only the relevant source for the current request.
+Start with [STATE.md](STATE.md). Read only the sources relevant to the request and the affected repo's own instructions.
 
 | Request | Open |
 | --- | --- |
-| Current scope, priorities, or blocker | [State](STATE.md) |
-| Business, product, marketing, sales, or support | [Operations](OPERATIONS.md) |
-| Approved implementation, CI, or release | [Engineering](ENGINEERING.md) |
-| Add resources or contribute evidence | [Contributor guide](CONTRIBUTING.md) and [resource index](resources/INDEX.md) |
-| Project decisions and approvals | [Decision log](DECISIONS.md) |
-| Evaluate a workflow | [Evaluations](evals/README.md) |
+| Current engineering work or blocker | [Checkpoint](STATE.md) and the original issue |
+| Implementation, CI, deployment, or release | [Engineering guide](ENGINEERING.md) |
+| Contribute a technical reference | [Contributor guide](CONTRIBUTING.md) and [resource index](resources/INDEX.md) |
+| Engineering decisions and approvals | [Decision log](DECISIONS.md) |
+| Evaluate the workflow | [Evaluation cases](evals/README.md) |
 
-Preserve the project's existing issue and decision authorities. Check approvals and current work before dispatching or retrying. Update the authoritative record after a milestone and leave one next action in state.
+Check existing issues, runs, worktrees, branches and PRs before dispatching or retrying. Verify the push URL before pushing. After a milestone, update the original record and leave one next action in the checkpoint.
